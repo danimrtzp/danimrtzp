@@ -1,4 +1,4 @@
-# 👋 Hola, soy danimrtzp
+# 👋 Hola, soy Daniel Martínez
 
 ### 🛡️ Ciberseguridad · 🐧 Linux · 🔍 Network Hacking
 
